@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+       
+ <meta charset="UTF-8"/>
+ <meta name="viewport"
+ content="width=device-width,
+ initial-scale=1.0"/>
+ <title>Simple E-commerce Shops</title>
+ <link rel="stylesheet"  href="style.css">
+ 
+ </head>
+    <body>
+<header>
+    <hi>My E-shop</hi>
+    <div id="cart">
+        🛒 Cart: <span id="cart-count">0</span> items
+      <button id="clear-cart">Clear Cart</button>
+      <button id="checkout">Checkout</button>
+      <ul id="cart-items"></ul>
+      <p id ="total-price">Total:R0></p>
+      <p id="checkout-message" style="color: green;font-weight: bold;"></p>
+        
+        
+      </div>
+</header>
+<main class="products">
+    <div class="product-card">
+        <img src="images/mazoe orange crush.jpeg" alt="Product 1"
+        class="product-image">
+        <h2 class="product-name">Mazoe Orange Crush</h2>
+           <p class="price">R85</p>
+           <label>Qty:</label>
+           <input type="number" class="quantity" value="1" min="1" max="10">
+           <button class="btn" data-price="85">Add to cart</button>
+           <button class="buy-now" data-price="85">Buy-now </button>
+       
+    
+
+    </div>  
+            
+        
+         
+    <div class=" product-card">
+         
+        <img src="images/cerevita.jpeg" alt="Product 2"
+        class="product-image">
+          <h2
+       class="product-name">Cerevita</h2>
+       <p class="price">R65</p>
+        <label>Qty:</label>
+       <input type="number" class="quantity" value="1" min="1" max="10">
+       <button class="btn" data-price="65">Add to cart</button>
+       <button class="buy-now" data-price="65">Buy-now </button>
+   </div>
+   <div class=" product-card">
+         
+    <img src="images/peanut butter.jpeg" alt="Product 3" 
+     class="product-image">   
+      <h2
+   class="product-name">Peanut Butter</h2>
+   <p class="price">R35</p> 
+   <label>Qty:</label>
+ <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="35">Add to cart</button>
+   <button class="buy-now" data-price="35">Buy-now </button>
+</div>
+
+<div class=" product-card">
+         
+    <img src="images/Pronutro-Original.png" alt="Product 4"
+    class="product-image">
+      <h2
+   class="product-name">Pronutro-Original</h2>
+   <p class="price">R60</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="60">Add to cart</button>
+   <button class="buy-now" data-price="60">Buy-now </button>
+
+</div>
+
+<div class=" product-card">
+         
+    <img src="images/proxy-image.jpeg" alt="Product 5"
+    class="product-image">
+      <h2
+   class="product-name">Chahorns Biscuits</h2>
+   <p class="price">R45</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1" max="10">
+   <button class="btn" data-price="45">Add to cart</button>
+   <button class="buy-now" data-price="45">Buy-now </button>
+</div><div class=" product-card">
+         
+    <img src="images/spuds assorted.jpeg" alt="Product 6"
+    class="product-image"> 
+      <h2
+   class="product-name">Spuds</h2>
+   <p class="price">R25</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1" max="10">
+   <button class="btn" data-price="25">Add to cart</button>
+   <button class="buy-now" data-price="25">Buy-now </button>
+</div>
+<div class=" product-card">
+         
+    <img src="images/things.jpeg" alt="Product 7"
+    class="product-image">
+      <h2
+   class="product-name">Things</h2>
+   <p class="price">R20</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1" max="10">
+   <button class="btn" data-price="20">Add to cart</button>
+   <button class="buy-now" data-price="20">Buy-now </button>
+</div>
+<div class=" product-card">
+         
+    <img src="images/Madras-Mild.png" alt="Product 8"
+    class="product-image">
+      <h2
+   class="product-name">Madras Curry Powder</h2>
+   <p class="price">R30</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1" max="10">
+   <button class="btn" data-price="30">Add to cart</button>
+   <button class="buy-now" data-price="30">Buy-now </button>
+</div>
+<div class=" product-card">
+         
+    <img src="images/Mixed-Fruit-Jam.png" alt="Product 9"
+    class="product-image">
+
+      <h2
+   class="product-name">Fruit Jam</h2>
+   <p class="price">R40</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1" max="10">
+   <button class="btn" data-price="40">Add to cart</button>
+   <button class="buy-now" data-price="40">Buy-now </button>
+</div>
+
+<div class=" product-card">
+   <img src="images/Pronutro-Original.png" alt="Product 10"
+    class="product-image">
+      <h2
+   class="product-name">Pronutro-Original</h2>
+   <p class="price">R60</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="60">Add to cart</button>
+   <button class="buy-now" data-price="60">Buy-now </button>
+
+</div>
+
+<div class=" product-card">
+         
+    <img src="images/pork pie.jpeg" alt="Product 11"
+    class="product-image">
+      <h2
+   class="product-name">Pork Pie</h2>
+   <p class="price">R25</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="25">Add to cart</button>
+   <button class="buy-now" data-price="25">Buy-now </button>
+
+</div>
+<div class=" product-card">
+         
+    <img src="images/korn kurls.jpeg" alt="Product 12"
+    class="product-image">
+      <h2
+   class="product-name">korn kurls</h2>
+   <p class="price">R18</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="18">Add to cart</button>
+   <button class="buy-now" data-price="18">Buy-now </button>
+
+</div>
+<div class=" product-card">
+         
+    <img src="images/sunjam.jpeg" alt="Product 13"
+    class="product-image">
+      <h2
+   class="product-name">sunjam</h2>
+   <p class="price">R45</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="45">Add to cart</button>
+   <button class="buy-now" data-price="45">Buy-now </button>
+
+</div>
+<div class=" product-card">
+         
+    <img src="images/cashel valley baked beans.jpeg" alt="Product 14"
+    class="product-image">
+      <h2
+   class="product-name">Cashel Valley baked beans</h2>
+   <p class="price">R15</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="15">Add to cart</button>
+   <button class="buy-now" data-price="15">Buy-now </button>
+</div>
+</div>
+<div class=" product-card">
+         
+    <img src="images/matemba.jpeg" alt="Product 15"
+    class="product-image">
+      <h2
+   class="product-name">Matemba</h2>
+   <p class="price">R35</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="35">Add to cart</button>
+   <button class="buy-now" data-price="35">Buy-now </button>
+
+</div>
+<div class=" product-card">
+         
+    <img src="images/buttercup margarine.jpeg" alt="Product 16"
+    class="product-image">
+      <h2
+   class="product-name">Buttercup margarine</h2>
+   <p class="price">R45</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="45">Add to cart</button>
+   <button class="buy-now" data-price="45">Buy-now </button>
+   </div>
+   <div class=" product-card">
+   <img src="images/cheeky chilli.jpeg" alt="Product 17"
+    class="product-image">
+      <h2
+   class="product-name">Cheeky Chilli</h2>
+   <p class="price">R35</p>
+    <label>Qty:</label>
+   <input type="number" class="quantity" value="1" min="1">
+   <button class="btn" data-price="35">Add to cart</button>
+   <button class="buy-now" data-price="35">Buy-now </button>
+
+</div>
+
+</div>
+
+
+</main>
+<footer>
+    <p>&copy;2025 Designed by PK Creative Designs</p>
+</footer>
+
+
+
+<div id="productModal" class="modal">
+  <div class="modal-content-box">
+    <span class="close">&times;</span>
+    <img id="modalImage" class="modal-img" src="images/mazoe blackberry.jpeg" alt="Product">
+    <h2 id="modalName">Product Name</h2>
+    <p id="modalDescription">This is the product description.</p>
+    <p id="modalStock">In Stock: <span id="modalStockCount">10</span></p>
+    <p id="modalPrice">Price: R<span id="modalPriceValue">0.00</span></p>
+    <button id="modalAddToCart" class="btn">Add to Cart</button>
+  </div>
+
+
+<script src="script.js"></script>
+    </body>
+
+
+
+</html>
